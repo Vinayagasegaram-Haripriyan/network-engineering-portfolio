@@ -49,7 +49,7 @@ Status: In Progress
 - Enterprise Network Design
 - Network Traffic Analysis
 
-Career Objective
+## Career Objective
 
 My immediate objective is to strengthen my practical networking knowledge and pursue an internship opportunity in Network Engineering or Network Support.
 
