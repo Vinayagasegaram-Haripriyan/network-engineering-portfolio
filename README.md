@@ -1,18 +1,18 @@
-Haripriyan Vinayagasegaram
+#Haripriyan Vinayagasegaram
 
-Network Engineering Student | Aspiring Network Engineer
+###Network Engineering Student | Aspiring Network Engineer
 
 I am currently pursuing a Higher Diploma in Network Engineering and Cybersecurity awarded by Cardiff Metropolitan University.
 
 My primary focus is developing strong technical foundations in computer networking, network infrastructure, routing, switching and network security through academic learning and practical laboratory exercises.
 
-Education
+##Education
 
 Cardiff Metropolitan University
 
 Higher Diploma in Network Engineering and Cybersecurity
 
-Technical Interests
+##Technical Interests
 
 - Computer Networking
 - Network Infrastructure
@@ -23,7 +23,7 @@ Technical Interests
 - Linux Administration
 - Python Programming
 
-Tools and Technologies
+##Tools and Technologies
 
 - Cisco Packet Tracer
 - Wireshark
@@ -31,9 +31,9 @@ Tools and Technologies
 - Python
 - Git and GitHub
 
-Projects
+##Projects
 
-Basic LAN Design
+###Basic LAN Design
 
 - Designing a Local Area Network using Cisco Packet Tracer.
 - Practising network device connectivity and IPv4 configuration.
@@ -41,7 +41,7 @@ Basic LAN Design
 
 Status: In Progress
 
-Upcoming Projects
+##Upcoming Projects
 
 - IP Addressing and Subnetting
 - VLAN Network Design
@@ -55,7 +55,7 @@ My immediate objective is to strengthen my practical networking knowledge and pu
 
 My long-term career interest is Network Security and Cybersecurity.
 
-Professional Links
+##Professional Links
 
 LinkedIn: "Haripriyan Vinayagasegaram" (https://www.linkedin.com/in/haripriyan-vinayagasegaram-063654209/)
 
